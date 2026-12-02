@@ -1,141 +1,137 @@
-# 👋 Hi, I'm Jaime Moreira
+# Hi, I'm Jaime Moreira 👋
 
-### Full-Stack Developer • Tech Lead • AI Engineering Graduate Student
+### Python Backend & Full-Stack Developer · Tech Lead · Applied AI Engineering
 
-Building scalable SaaS platforms with Python, Django, FastAPI and Artificial Intelligence.
+**Building and operating production software — REST APIs, SaaS platforms, generative AI integrations, and AWS infrastructure.**
 
-🚀 Lead Developer of a B2B SaaS platform for the iGaming industry
-🛡️ Developer of systems used across Bahia's public service network
-🤖 Building AI-powered solutions for compliance and responsible gaming
-🌎 Open to remote international opportunities
+📍 Salvador, Bahia, Brazil · 💼 Open to backend/full-stack opportunities (Brazil remote or Salvador)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/jaime-moreira-a6a69a266/)
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge\&logo=microsoft-outlook\&logoColor=white)](mailto:jaime.moreira1995@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaime-moreira-a6a69a266/)
+[![Email](https://img.shields.io/badge/Email-Contact-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:jaime.moreira1995@outlook.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JaimeMoreira)
 
 ---
 
-# 🎯 Professional Highlights
+## About me
 
-* Lead Developer and Architect of a Responsible Gaming SaaS platform
-* Experience designing and delivering production systems used by thousands of users
-* Technical leadership, software architecture and product development
-* AI integration for compliance, monitoring and operational automation
-* 10+ years in technology, evolving from infrastructure and support to software engineering
+I'm a software developer focused on **Python/Django backend engineering**, with hands-on **React** experience and **8+ years in IT**, including infrastructure, systems administration, and technical leadership.
+
+I've built solutions for public-sector operations and B2B businesses, spanning secure APIs, relational databases, cloud deployments, troubleshooting, analytics, and applied generative AI. I'm currently pursuing postgraduate studies in **Applied AI Engineering** (expected 2027).
 
 ---
 
-# 🚀 Featured Projects
+## Featured projects
 
-## 🎰 CompulSafe — Responsible Gaming SaaS
+### 🛡️ Compulsafe | Responsible Gambling B2B SaaS
+**Lead Developer & Tech Lead** · Private commercial project
 
-**Tech Lead & Lead Developer**
+A multi-tenant SaaS platform supporting psychologists and licensed betting operators with responsible gambling workflows, case follow-up, risk assessment, and compliance operations.
 
-A B2B SaaS platform built for betting operators and gaming companies, focused on responsible gaming compliance and player protection.
+- Designed and developed the application with **Python, Django, MySQL, and React**.
+- Integrated **Google Gemini API** and **Zendesk** to analyze support conversations and generate structured notes for professional review.
+- Used AI for retrospective analysis of **4,415 support conversations**, helping flag cases for further attention.
+- Built APIs, reporting dashboards, authentication, and business workflows.
+- Supported production operations and deployments with **AWS ECS Fargate, RDS, S3, CloudFront, ALB, and CloudWatch**.
 
-### Key Contributions
+**Stack:** `Python` `Django` `React` `MySQL` `Docker` `AWS` `Gemini API` `Zendesk`
 
-* Designed and implemented the system architecture
-* Led backend development and technical decisions
-* Integrated AI-powered workflows and monitoring agents
-* Built dashboards and analytical tools for decision makers
-* Conducted technical onboarding with enterprise clients
+### 🎓 Academia do Jogo Responsável | Educational Platform
+**Full-Stack Developer** · Private commercial project
 
-**Stack:** Python • Django • FastAPI • AI • MySQL • Power BI
+An education platform with video courses, interactive activities, progress tracking, and integration with Compulsafe.
 
----
+- Built the **Django REST Framework** backend and **React/PWA** frontend.
+- Designed secure system-to-system integrations using **opaque UUIDs, token-based authentication, and HMAC-signed webhooks**.
+- Delivered private videos using **Amazon S3 and signed CloudFront URLs**, plus server-side validation for activity scores.
+- Applied data minimization and privacy-by-design principles.
 
-## 🪪 S4IPM — Identity Management System
+**Stack:** `Python` `Django REST Framework` `React` `REST APIs` `S3` `CloudFront` `HMAC`
 
-**Software Developer**
+### 🪪 S4IPM | Public-Sector Operations
+**Software Developer** · Public-sector project
 
-Web platform supporting identity management processes and the implementation of Brazil's National Identity Card (CIN).
+A web system supporting administrative and operational workflows in Bahia's identity services.
 
-### Key Contributions
+- Developed backend workflows, permission controls, reports, and database queries.
+- Contributed to systems used in public-service environments and operational teams.
 
-* Backend development
-* Database design and optimization
-* Integration with governmental systems
-* Support during statewide deployment
+**Stack:** `Python` `Django` `MySQL` `JavaScript` `Linux`
 
-**Stack:** Python • Django • MySQL • Linux • JavaScript
+### 📊 Analytics & Reporting
+Built dashboards and automated reporting to support business and public-sector decisions.
 
----
+**Stack:** `Power BI` `SQL` `Python` `Pandas` `Google Sheets`
 
-## 📊 Strategic Analytics Dashboards
-
-Development of business intelligence solutions used by managers, directors and government stakeholders.
-
-**Stack:** Power BI • SQL • Google Sheets • Data Analysis
-
----
-
-# 💻 Tech Stack
-
-## Core Technologies
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-
-## Areas of Expertise
-
-* SaaS Development
-* Software Architecture
-* Backend Engineering
-* Artificial Intelligence
-* REST APIs
-* Data Analytics
-* Technical Leadership
-* Product Development
+> Some projects are private or belong to organizations I've worked with. I can discuss the architecture, technical decisions, and my contributions.
 
 ---
 
-# 📈 Professional Snapshot
+## Tech stack
 
-🏗️ Production Systems Delivered: 3+
+**Backend & APIs**
 
-🤖 AI Products & Integrations: Multiple
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-3465A4?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Webhooks](https://img.shields.io/badge/Webhooks-HMAC--SHA256-4B5563?style=flat-square)
 
-👥 Leadership Experience: Technical Leadership & Mentoring
+**Frontend**
 
-🏢 Current Role: Tech Lead & Software Engineer
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
-🌎 Based in Brazil
+**Database, cloud & DevOps**
 
-🚀 Open to International Opportunities
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![ECS](https://img.shields.io/badge/ECS-Fargate-FF9900?style=flat-square)
+![RDS](https://img.shields.io/badge/AWS-RDS-527FFF?style=flat-square)
+![S3](https://img.shields.io/badge/AWS-S3-569A31?style=flat-square)
+![CloudFront](https://img.shields.io/badge/AWS-CloudFront-8C4FFF?style=flat-square)
+![CloudWatch](https://img.shields.io/badge/AWS-CloudWatch-FF4F8B?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Applied AI & analytics**
+
+![Gemini](https://img.shields.io/badge/Google-Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLM-Integrations-6941C6?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+<details>
+<summary><b>Additional knowledge / currently expanding</b></summary>
+
+`FastAPI` · `Celery` · `MongoDB` · `C#/.NET` · Applied AI/ML engineering
+
+</details>
 
 ---
 
-# 📚 Education
+## Engineering focus
 
-### Postgraduate Degree in Applied AI Engineering
+`API Design` · `Secure Integrations` · `SaaS Architecture` · `Production Support` · `Cloud Operations` · `Technical Leadership` · `Data Privacy`
 
-*Expected Graduation: 2027*
+## Education
 
-### Associate Degree in Systems Analysis and Development
-
----
-
-# 📜 Certifications
-
-* CS50 – Introduction to Computer Science (Harvard University)
-* Python Data Science Bootcamp (DIO)
-* SQL & NoSQL Databases (DIO)
+- **Postgraduate degree in Applied AI Engineering** — in progress, expected May 2027
+- **Technology degree in Systems Analysis and Development** — Uniasselvi
+- **CS50: Introduction to Computer Science** — Harvard University
+- **Python Data Science Bootcamp** — DIO
 
 ---
 
-# 🤝 Let's Connect
+## Let's connect
 
-* 💼 LinkedIn: [www.linkedin.com/in/jaime-moreira-a6a69a266](http://www.linkedin.com/in/jaime-moreira-a6a69a266)
-* 📧 Email: [jaime.moreira1995@outlook.com](mailto:jaime.moreira1995@outlook.com)
-* 💻 GitHub: github.com/JaimeMoreira
+Interested in solving real-world problems with **Python, scalable APIs, applied AI, and cloud software**.
 
----
+📧 [Email](mailto:jaime.moreira1995@outlook.com) · 💼 [LinkedIn](https://www.linkedin.com/in/jaime-moreira-a6a69a266/)
 
-> *From infrastructure and public-sector systems to AI-powered SaaS products — continuously building technology that delivers real-world impact.*
+> Building practical software that connects people, systems, and real-world needs.
